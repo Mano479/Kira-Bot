@@ -1,0 +1,18 @@
+{
+  "name": "nft",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "randos": "node ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "canvas": "^2.9.3",
+    "merge-images": "^2.0.0",
+    "nft": "file:",
+    "sharp": "^0.29.3"
+  }
+}

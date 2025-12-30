@@ -1,0 +1,9 @@
+{
+    "apps": [
+      {
+        "name": "kira",
+        "script": "./index.js",
+        "node_args": ["0","id", "TOKEN", "id"]
+      }
+    ]
+}
